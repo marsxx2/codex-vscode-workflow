@@ -1,0 +1,41 @@
+# Local tools and editor state
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+*.log
+/.vscode/*.local.json
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+/.codex/auth.json
+/.codex/sessions/
+/.codex/history.jsonl
+/.codex/log/
+/secrets/
+/credentials/
+
+# Private workflow records. Keep a separate, versioned private backup.
+# These paths are anchored so the synthetic examples stay in Git.
+/.workflow-inputs/
+/.codex-graph/
+/graphify-out/
+/docs/candidates/
+/docs/history/
+/docs/human-tests/
+/docs/proofs/
+/docs/reports/
+/docs/state/
+/docs/progress.md
+/docs/recovery.md
+/docs/retained.txt

@@ -1,0 +1,6 @@
+interface:
+  display_name: "ECC · Database migrations"
+  short_description: "Plan a compatible schema change and rehearse recovery"
+  default_prompt: "Use $ecc-database-migrations for the assigned scope and report evidence and gaps."
+policy:
+  allow_implicit_invocation: false

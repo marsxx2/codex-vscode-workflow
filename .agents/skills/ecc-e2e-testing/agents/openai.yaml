@@ -1,0 +1,6 @@
+interface:
+  display_name: "ECC · Playwright journeys"
+  short_description: "Check browser behavior, persistence and failed requests"
+  default_prompt: "Use $ecc-e2e-testing for the assigned scope and report evidence and gaps."
+policy:
+  allow_implicit_invocation: false

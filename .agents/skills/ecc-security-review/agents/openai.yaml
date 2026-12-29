@@ -1,0 +1,6 @@
+interface:
+  display_name: "ECC · Security review"
+  short_description: "Trace a control and verify denied actions leave no effects"
+  default_prompt: "Use $ecc-security-review for the assigned scope and report evidence and gaps."
+policy:
+  allow_implicit_invocation: false

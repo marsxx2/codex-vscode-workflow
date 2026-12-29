@@ -1,0 +1,1 @@
+Start a local order API and fulfillment worker. Ship exactly once for each confirmed order, even on duplicate event delivery or worker restart. Keep the previous event format readable. Both repositories require CI and the integrated run must pass.

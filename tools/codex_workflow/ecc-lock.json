@@ -1,0 +1,38 @@
+{
+  "ecc-database-migrations": {
+    "heading": "## Zero-Downtime Migration Strategy",
+    "interface": "d53471b0ec228a1f7d5ea01aa1192b6e28447d26f3bd97ee35219db82ae54bfe",
+    "reference": "a1ee64fec368e092ff1d5d0b2c5ae6f16b390807daf3db60b6f0763a5a3b848a",
+    "skill": "af982c1c0720eaf6d1c92e556f85d6af3e1d26e6a28ccc3e0a0e2f42db863fa6"
+  },
+  "ecc-django-security": {
+    "heading": "## Quick Security Checklist",
+    "interface": "c0d708de79c2e233f5756286b84fddbd5de5cc0e0e41872a645369d7123ff771",
+    "reference": "e9400e70fdd6cddbcd2109672e444f02a3e99bb84eb7d8dea62c631fda9df8e5",
+    "skill": "2dd84e1e09f9d7e506b71fb3df0fa9c9b7a17eb91c7ff0a5a9bdc4e862d17086"
+  },
+  "ecc-e2e-testing": {
+    "heading": "## Artifact Management",
+    "interface": "a06042f315828dd0def9484709f103c21000f2ed80a5cb3eccbe586afd1c6bfb",
+    "reference": "ad78e8e449ed036695304f56d313187d4302f267e9538ebd6fd8633ee1a3cdfb",
+    "skill": "45ac9d962b4804e9aa7a3be98e879ae4e4def62bd3fd6041d4c6e6f046e080bc"
+  },
+  "ecc-golang-patterns": {
+    "heading": "### Error Wrapping with Context",
+    "interface": "929fec233bbaef0cb723e3d15b04d3bf6e2bcd92287e87030a94d1177a9e5194",
+    "reference": "d9ed7a811edc87a65143275cf4426393a0ff53396dff644df7d1a8338b7c9683",
+    "skill": "17de2c9afba677dcc91444c34c8c972498592d0f2b5378c8b1bc79b47f71afd7"
+  },
+  "ecc-python-testing": {
+    "heading": "### Parametrize with IDs",
+    "interface": "08c7052805cbeb68b4f4bb089d1591f4336b4a180d406f172f590cc92b1b9efd",
+    "reference": "2bdf44eea7a54dd2d3507b9bb495514b28c9884dae3facdd696e44961ffbce4b",
+    "skill": "e5a5501a4c4f0d41db8cd87a172a5d65c85efedd678a64fd57505d7b929d9469"
+  },
+  "ecc-security-review": {
+    "heading": "## Pre-Deployment Security Checklist",
+    "interface": "4e94ec32a26e670d948e985e4ae063b952d6b864ec21f7752859a1dd271643f7",
+    "reference": "5a7054ca084ee326eb6b2fe21217240236bc45786b065c902c41d411f67679b5",
+    "skill": "9911b1cf18688dfa90a80dc8c1cc942f221d4038343be93acb7e00265455a6a6"
+  }
+}

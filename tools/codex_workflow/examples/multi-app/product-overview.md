@@ -1,0 +1,1 @@
+Start a synthetic catalog locally. The storefront lists available items. An operator can change stock from the admin interface. The mobile app displays the same stock. A change must appear in both clients after refresh. Customers cannot update stock. Keep existing catalog-v1 client support.

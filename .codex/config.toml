@@ -1,0 +1,15 @@
+# Project defaults. Confirm the two model IDs in the IDE before the first build.
+model = "gpt-6.3-astra"
+model_reasoning_effort = "high"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[features]
+goals = true
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
+default_subagent_model = "gpt-6.2-sol"
+# The implementer leaves its effort unset so a complex assignment can request high.
+default_subagent_reasoning_effort = "medium"

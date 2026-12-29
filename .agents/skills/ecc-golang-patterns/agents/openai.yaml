@@ -1,0 +1,6 @@
+interface:
+  display_name: "ECC · Go implementation"
+  short_description: "Preserve error identity, cancellation and resource cleanup"
+  default_prompt: "Use $ecc-golang-patterns for the assigned scope and report evidence and gaps."
+policy:
+  allow_implicit_invocation: false

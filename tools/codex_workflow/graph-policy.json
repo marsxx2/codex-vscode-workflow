@@ -1,0 +1,7 @@
+{
+  "mode": "AUTO",
+  "auto_min_source_files": 12,
+  "sync_timeout_seconds": 300,
+  "read_timeout_seconds": 30,
+  "max_output_chars": 6000
+}
