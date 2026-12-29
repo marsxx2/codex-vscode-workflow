@@ -1,5 +1,8 @@
 # Codex Workflow for VS Code
 
+[![Workflow checks](https://github.com/marsxx2/codex-vscode-workflow/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/marsxx2/codex-vscode-workflow/actions/workflows/checks.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Turn a project brief into small, testable changes with Codex. The workflow gives each task an owner, asks separate reviewers to check the work and keeps a record of what you tested. You decide whether to accept the result.
 
 **[Start here if you're new to VS Code](docs/getting-started.md)** · [Use an existing project](docs/existing-project.md) · [Copy a prompt](docs/using-codex.md) · [Release notes](CHANGELOG.md)
@@ -59,5 +62,6 @@ The coordinator can use nine named roles, with up to three child threads open at
 - [Checker commands](tools/codex_workflow/README.md) and [record sequence](tools/codex_workflow/protocol.md) explain the tools behind a build. A passing check cannot authenticate a person or approve a release.
 - [Troubleshooting](docs/getting-started.md#troubleshooting) explains common setup and status messages.
 - [Contributing and offline tests](CONTRIBUTING.md) explains how to check changes to the workflow itself.
+- [Code of conduct](CODE_OF_CONDUCT.md) covers community expectations and how to report a concern.
 
 Independent community project. No affiliation with or endorsement by OpenAI or Microsoft. Distributed under the [MIT License](LICENSE). The six adapted ECC skills retain their [upstream notice](THIRD-PARTY-NOTICES.md).

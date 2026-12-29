@@ -1,6 +1,6 @@
 # Contributing
 
-Use a fresh copy of the workflow repository. Keep private projects, generated evidence, agent conversations and account settings elsewhere. For a security concern, follow [private reporting](SECURITY.md).
+Please read our [code of conduct](CODE_OF_CONDUCT.md) before participating. Use a fresh copy of the workflow repository. Keep private projects, generated evidence, agent conversations and account settings elsewhere. For a security concern, follow [private reporting](SECURITY.md).
 
 ## Report a problem
 
@@ -37,3 +37,7 @@ To focus on one suite, use a command such as `python3 -B tools/codex_workflow/re
 ## Maintainer release checks
 
 Use a clean checkout. Confirm that the two Linux jobs in [Workflow checks](.github/workflows/checks.yml) pass on the intended commit. Check the README on a fresh extraction including dotfiles. Review the staged files, credits, license, version and release notes. Check named roles in a trusted local editor session before claiming live compatibility. Publish only the reviewed commit and matching artifacts. Verify the downloadable ZIP in a separate folder. Keep private vulnerability reporting available.
+
+After publishing, open **Insights → Community Standards** to verify that GitHub recognizes the code of conduct. Click the README badges to check that the first opens this project’s **Workflow checks** runs and the second opens the MIT license.
+
+If you reuse this repository as a template, update both GitHub URLs in the status badge to match your own owner, repository, workflow filename and branch. Remove the badge if you do not run those checks. Keep the license badge consistent with the license of your project.
